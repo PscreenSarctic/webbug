@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RKFA · Exhibitions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-exhibitions">
+
+<header class="rk-top">
+  <div class="container-xxl rk-container">
+    <div class="rk-top-inner">
+
+      <div class="d-flex align-items-center gap-3">
+        <button class="rk-burger" type="button" data-bs-toggle="offcanvas" data-bs-target="#rkMenu">
+          &#9776;
+        </button>
+        <a class="rk-logo" href="index.html">RK</a>
+      </div>
+
+      <nav class="rk-nav d-none d-lg-flex">
+        <a class="rk-nav-link nav-home" href="index.html">HOME</a>
+        <a class="rk-nav-link nav-exhibitions" href="exhibitions.html">EXHIBITIONS</a>
+        <a class="rk-nav-link nav-artists" href="artists.html">ARTISTS</a>
+        <a class="rk-nav-link nav-artfairs" href="artfairs.html">ART FAIRS</a>
+        <a class="rk-nav-link nav-about" href="about.html">ABOUT</a>
+      </nav>
+
+      <div class="rk-right d-none d-lg-flex">
+        <a class="rk-small-link rk-search-toggle" href="javascript:void(0)">Search</a>
+        <div class="rk-search-dropdown">
+          <input type="text" class="rk-search-input" placeholder="Search exhibitions, artists, artworks...">
+        </div>
+        <a class="rk-small-link" href="contact.html">Contact</a>
+      </div>
+
+    </div>
+    <div class="rk-top-line"></div>
+  </div>
+</header>
+
+<div class="offcanvas offcanvas-start rk-offcanvas" tabindex="-1" id="rkMenu">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body rk-offcanvas-body">
+    <a class="rk-off-link" href="login.html">LOG IN</a>
+    <a class="rk-off-link" href="share.html">SHARE</a>
+    <a class="rk-off-link" href="language.html">LANGUAGE</a>
+    <a class="rk-off-link" href="settings.html">SETTING</a>
+    <hr class="my-2">
+    <button class="btn rk-mini-btn" type="button" id="rkOpenSearch">Search</button>
+    <div id="rkSearchWrap" class="rk-search-wrap">
+      <form class="d-flex gap-2" onsubmit="return false;">
+        <input class="form-control rk-search-input" type="search" placeholder="Type keywords…">
+        <button class="btn rk-mini-btn" type="button">Go</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main class="rk-page rk-page-flush">
+
+  <section class="rk-about-hero rk-ex-hero d-flex align-items-center">
+    <div class="container-xxl rk-container">
+      <div class="row align-items-center justify-content-center g-5">
+        
+        <div class="col-lg-4 text-center text-lg-end">
+          <img src="images/屏幕截图 2025-12-30 202550.png" alt="RK Logo" class="rk-hero-logo">
+        </div>
+
+        <div class="col-lg-6 text-center text-lg-start">
+          <h1 class="rk-h rk-h-hero mb-2">EXHIBITIONS</h1>
+          <p class="rk-p rk-hero-desc">
+            Discover our current, upcoming, and past exhibitions across Kuala Lumpur, Singapore, and Bangkok.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="container-xxl rk-container">
+
+    <div class="rk-filter-row justify-content-center py-5" id="exhibitionFilters">
+      <button class="rk-pill is-on" onclick="toggleFilter(this)">All</button>
+      <button class="rk-pill" onclick="toggleFilter(this)">Current Exhibitions</button>
+      <button class="rk-pill" onclick="toggleFilter(this)">Upcoming Exhibitions</button>
+      <button class="rk-pill" onclick="toggleFilter(this)">Past Exhibitions</button>
+    </div>
+
+    <div class="rk-artfair-list-container rk-exhibition-list-box p-4 p-lg-5 mb-5">
+      
+      <h4 class="rk-kicker rk-header-current mb-4">CURRENT EXHIBITION</h4>
+
+      <div class="row align-items-start mb-5">
+        <div class="col-lg-7 pe-lg-5 mb-4 mb-lg-0">
+          <p class="rk-p-small text-uppercase mb-2 rk-date-label">17 January - 14 February 2026</p>
+          
+          <h3 class="rk-h rk-h-mid rk-ex-title-link mb-3">
+            <a href="viewdetail.html" class="rk-link-reset">Hasanul Isyraf Idris – Bintang Hijau</a>
+          </h3>
+          
+          <div class="mb-3">
+             <p class="rk-p mb-0"><strong>Richard Koh Fine Art</strong></p>
+             <p class="rk-p mb-0">Blk 47 Malan Rd #01-26</p>
+             <p class="rk-p">Gillman Barracks, Singapore 109444</p>
+          </div>
+
+          <div class="card card-body bg-transparent border-0 p-0 mb-3">
+             <div class="mb-0 pt-3 rk-info-divider">
+               <p class="rk-p mb-0"><strong>Open Tuesday - Saturday</strong><br>11 am - 7 pm</p>
+               <p class="rk-p mb-0">Closed on Sunday, Monday and Public Holiday</p>
+               <p class="rk-p mb-0"> His practice spans a variety of media, including painting, drawing, installation, video work, and sculpture. His works typically manifest hybridity of fictional and surreal iconography drawn from the personal invention as from a melange of pop cultural references, such as comic books, science fiction, street art, and film. He personifies his personal struggles as an artist with strange characters and creatures that inhabit his invented universes.</p>
+             </div>
+          </div>
+
+          <button class="rk-ex-btn rk-btn-light mt-2" type="button">
+             <a href="viewdetail.html" class="rk-link-reset">VIEW EXHIBITION <span aria-hidden="true" class="ms-1">→</span></a>
+          </button>
+        </div>
+
+        <div class="col-lg-5">
+           <a href="viewdetail.html" class="rk-img-link">
+             <img src="images/RKFA-SG-E-invite-general_Bintang-Hijau-Green-Star_Hasanul-Isyraf-Idris-scaled.jpg" class="rk-img-tile w-100 d-block">
+           </a>
+        </div>
+      </div>
+     
+      <hr class="my-5 rk-section-divider">
+
+      <h4 class="rk-kicker rk-header-past mb-4">PAST EXHIBITION</h4>
+
+      <div class="row align-items-start">
+        <div class="col-lg-7 pe-lg-5 mb-4 mb-lg-0">
+          <p class="rk-p-small text-uppercase mb-2 rk-date-label">22 November - 20 December 2025</p>
+          
+          <h3 class="rk-h rk-h-mid rk-ex-title-link mb-3">
+            <a href="viewdetail.html" class="rk-link-reset">Susie Wong – Of Pools and Paradise</a>
+          </h3>
+          
+          <div class="mb-3">
+             <p class="rk-p mb-0"><strong>Richard Koh Fine Art</strong></p>
+             <p class="rk-p mb-0">Blk 47 Malan Road, #01-26</p>
+             <p class="rk-p">Gillman Barracks, Singapore 109444</p>
+          </div>
+
+          <div class="collapse" id="exhibitPast1">
+            <div class="card card-body bg-transparent border-0 p-0 mb-3">
+              <div class="mb-4 pt-3 rk-info-divider">
+                <p class="rk-p mb-2"><strong>Tuesday - Saturday</strong>, 11 am - 7 pm<br>Closed on Sunday, Monday and Public Holiday</p>
+              </div>
+              <p class="rk-p rk-desc-text">
+                Richard Koh Fine Art (RKFA) Singapore is pleased to present Of Pools and Paradise, a solo exhibition by Singaporean artist Susie Wong, featuring her recent paintings and gumoil prints alongside a selection of early drawings and studies from the 1980s, shown publicly for the first time. The exhibition will be...
+              </p>
+            </div>
+          </div>
+
+          <button class="rk-ex-btn rk-btn-light mt-2" type="button" 
+                  data-bs-toggle="collapse" data-bs-target="#exhibitPast1" aria-expanded="false">
+            MORE INFORMATION <span aria-hidden="true" class="ms-1">+</span>
+          </button>
+        </div>
+
+        <div class="col-lg-5">
+           <a href="viewdetail.html" class="rk-img-link">
+             <img src="images/RKFA-SG-E-invite-general_Of-Pools-and-Paradise_Susie-Wong-scaled.jpg" alt="Susie Wong" class="rk-img-tile w-100 d-block">
+           </a>
+        </div>
+      </div>
+    </div> 
+  </div>
+</main>
+
+<script>
+  function toggleFilter(btn) {
+    var buttons = document.querySelectorAll('#exhibitionFilters .rk-pill');
+    buttons.forEach(function(b) {
+      b.classList.remove('is-on');
+    });
+    btn.classList.add('is-on');
+  }
+</script>
+
+<footer class="rk-footer">
+  <div class="container-xxl rk-container">
+    <div class="row">
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">SINGAPORE</h5>
+        <p>47 Jalan Pemimpin #03-05<br>Singapore 577200</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">BANGKOK</h5>
+        <p>Narathiwas Road, Bangkok</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">CONTACT</h5>
+        <p>+60 65 XXXX XXXX</p>
+        <p>info@rkfineart.com</p>
+      </div>
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">FOLLOW US</h5>
+        <ul>
+          <li><i class="bi bi-facebook"></i> Facebook</li>
+          <li><i class="bi bi-youtube"></i> YouTube</li>
+          <li><i class="bi bi-instagram"></i> Instagram</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rk-footer-copy">
+      © 2025 Richard Koh Fine Art. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RKFA · Exhibitions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-contact">
+
+<header class="rk-top">
+  <div class="container-xxl rk-container">
+    <div class="rk-top-inner">
+
+      <div class="d-flex align-items-center gap-3">
+        <button class="rk-burger" type="button" data-bs-toggle="offcanvas" data-bs-target="#rkMenu">
+          ☰
+        </button>
+        <a class="rk-logo" href="index.html">RK</a>
+      </div>
+
+      <nav class="rk-nav d-none d-lg-flex">
+        <a class="rk-nav-link nav-home" href="index.html">HOME</a>
+        <a class="rk-nav-link nav-exhibitions" href="exhibitions.html">EXHIBITIONS</a>
+        <a class="rk-nav-link nav-artists" href="artists.html">ARTISTS</a>
+        <a class="rk-nav-link nav-artfairs" href="artfairs.html">ART FAIRS</a>
+        <a class="rk-nav-link nav-about" href="about.html">ABOUT</a>
+      </nav>
+
+      <div class="rk-right d-none d-lg-flex">
+        <a class="rk-small-link rk-search-toggle" href="javascript:void(0)">Search</a>
+        <div class="rk-search-dropdown">
+          <input type="text" class="rk-search-input" placeholder="Search exhibitions, artists, artworks...">
+        </div>
+        <a class="rk-small-link" href="contact.html">Contact</a>
+      </div>
+
+    </div>
+    <div class="rk-top-line"></div>
+  </div>
+</header>
+
+<div class="offcanvas offcanvas-start rk-offcanvas" tabindex="-1" id="rkMenu" aria-labelledby="rkMenuLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="rkMenuLabel">Menu</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body rk-offcanvas-body">
+    <a class="rk-off-link" href="login.html">LOG IN</a>
+    <a class="rk-off-link" href="share.html">SHARE</a>
+    <a class="rk-off-link" href="language.html">LANGUAGE</a>
+    <a class="rk-off-link" href="settings.html">SETTING</a>
+    <hr class="my-2">
+    <button class="btn rk-mini-btn" type="button" id="rkOpenSearch">Search</button>
+    <div id="rkSearchWrap" class="rk-search-wrap">
+      <form class="d-flex gap-2" onsubmit="return false;">
+        <input class="form-control rk-search-input" type="search" placeholder="Type keywords…" aria-label="Search">
+        <button class="btn rk-mini-btn" type="button">Go</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main class="rk-page rk-page-flush">
+  <div class="container-xxl rk-container">
+
+    <div class="row rk-section align-items-center rk-contact-top-section">
+      
+      <div class="col-lg-5 mb-5 mb-lg-0">
+        <div class="rk-team-card rk-contact-logo-card d-flex flex-column align-items-center justify-content-center">
+           
+           <img src="images/屏幕截图 2025-12-30 202550.png" alt="RK Logo" class="rk-contact-logo-img">
+           
+           <h3 class="mt-4 rk-contact-brand-text">
+             Richard Koh Fine Art
+           </h3>
+           
+        </div>
+      </div>
+     
+      <div class="col-lg-7 ps-lg-5">
+        <h2 class="rk-h rk-h-mid mb-4">CONTACT US</h2>
+
+        <form id="contactForm" onsubmit="return false;">
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email Address">
+          </div>
+
+          <div class="row g-3 mb-3">
+            <div class="col">
+              <input type="text" class="form-control" placeholder="First name" aria-label="First name">
+            </div>
+            <div class="col">
+              <input type="text" class="form-control" placeholder="Last name" aria-label="Last name">
+            </div>
+          </div>
+
+          <div class="mb-3">
+             <input type="text" class="form-control" placeholder="Location">
+          </div>
+
+          <div class="form-check mb-4">
+            <input class="form-check-input" type="checkbox" value="" id="saveInfo">
+            <label class="form-check-label rk-p-small" for="saveInfo">
+              Save my name, email, and website in this browser for the next time I comment.
+            </label>
+          </div>
+
+          <button type="submit" class="rk-ex-btn rk-ex-btn-solid border-0">
+            SUBMIT
+          </button>
+        </form>
+      </div>
+    </div>
+    
+  
+  <div class="rk-divider"></div>
+
+  <div class="row rk-section">
+    <div class="col-lg-4 mb-4 mb-lg-0">
+      <h3 class="rk-h rk-h-sec rk-header-brown mb-4">1. We are Here</h3>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Make an Order</h5>
+        <p class="rk-p">
+          +65 9656 1670<br>
+          +65 9109 8011
+        </p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Customer Service</h5>
+        <p class="rk-p">
+          Email: info@rkfineart.com / <br>
+          stella@rkfineart.com
+        </p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Opening Time</h5>
+        <p class="rk-p">
+          Open on Tuesday — Saturday, 11am — 7pm.<br>
+          Closed on Sundays, Mondays and public holidays.
+        </p>
+      </div>
+      
+      <div class="d-flex gap-3">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-twitter"></i>
+      </div>
+    </div>
+
+    <div class="col-lg-8">
+      <div class="mb-3">
+        <h4 class="rk-h-mid rk-loc-header mb-1">SINGAPORE</h4>
+        <p class="rk-p-small text-uppercase mb-1">RICHARD KOH FINE ART PTE LTD</p>
+        <p class="rk-p-small">Blk 47 Malan Road, #01-26 Gillman Barracks, Singapore 109444</p>
+      </div>
+
+      <div class="ratio ratio-21x9 rk-map-box">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d31006.630883403952!2d100.571587!3d13.728809!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f94154ccdef%3A0xd0498270b474c81e!2sRichard%20Koh%20Fine%20Art%20(Bangkok)!5e0!3m2!1szh-CN!2sus!4v1767109702462!5m2!1szh-CN!2sus" width="600" height="450" class="rk-map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="rk-divider"></div>
+
+  <div class="row rk-section">
+    <div class="col-lg-4 mb-4 mb-lg-0">
+      <h3 class="rk-h rk-h-sec rk-header-brown mb-4">2. We are Here</h3>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Make an Order</h5>
+        <p class="rk-p">
+          +66 2123 4567<br>
+          +66 8901 2345
+        </p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Customer Service</h5>
+        <p class="rk-p">
+          Email: info@rkfineart.com / <br>
+          bangkok@rkfineart.com
+        </p>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="rk-p rk-fw-600 mb-1">Opening Time</h5>
+        <p class="rk-p">
+          Open on Tuesday — Saturday, 11am — 7pm.<br>
+          Closed on Sundays, Mondays and public holidays.
+        </p>
+      </div>
+       <div class="d-flex gap-3">
+        <i class="bi bi-facebook"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-twitter"></i>
+      </div>
+    </div>
+
+    <div class="col-lg-8">
+      <div class="mb-3">
+        <h4 class="rk-h-mid rk-loc-header mb-1">THAILAND</h4>
+        <p class="rk-p-small text-uppercase mb-1">RICHARD KOH FINE ART BANGKOK</p>
+        <p class="rk-p-small">Peterson Building, 712/1, 9th Floor, Sukhumvit Rd, Khlong Tan, Khlong Toei, Bangkok 10110, Thailand</p>
+      </div>
+
+      <div class="ratio ratio-21x9 rk-map-box">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d31006.630883403952!2d100.571587!3d13.728809!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e29f94154ccdef%3A0xd0498270b474c81e!2sRichard%20Koh%20Fine%20Art%20(Bangkok)!5e0!3m2!1szh-CN!2sus!4v1767109702462!5m2!1szh-CN!2sus" width="600" height="450" class="rk-map-iframe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<footer class="rk-footer">
+  <div class="container-xxl rk-container">
+    <div class="row">
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">SINGAPORE</h5>
+        <p>47 Jalan Pemimpin #03-05<br>Singapore 577200</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">BANGKOK</h5>
+        <p>Narathiwas Road, Bangkok</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">CONTACT</h5>
+        <p>+60 65 XXXX XXXX</p>
+        <p>info@rkfineart.com</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">FOLLOW US</h5>
+        <ul>
+          <li><i class="bi bi-facebook"></i> Facebook</li>
+          <li><i class="bi bi-youtube"></i> YouTube</li>
+          <li><i class="bi bi-instagram"></i> Instagram</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="rk-footer-copy">
+      © 2025 Richard Koh Fine Art. All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="site.js"></script>
+  
+<div class="modal fade" id="thankYouModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rk-modal-content-styled">
+      
+      <div class="modal-body text-center p-5">
+        <div class="rk-modal-icon">
+          ✓
+        </div>
+        
+        <h3 class="rk-h rk-h-mid mb-3">THANK YOU!</h3>
+        
+        <p class="rk-p rk-modal-text mb-4">
+          Thanks for contacting us.<br>
+          We have received your message and will reply to you shortly.
+        </p>
+
+        <button type="button" class="rk-ex-btn rk-ex-btn-solid border-0" data-bs-dismiss="modal">
+          CLOSE
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RKFA · Exhibitions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-artists">
+
+
+<!-- =========================
+     HEADER
+     ========================= -->
+<header class="rk-top">
+  <div class="container-xxl rk-container">
+    <div class="rk-top-inner">
+
+      <div class="d-flex align-items-center gap-3">
+        <button class="rk-burger" type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#rkMenu">
+          &#9776;
+        </button>
+        <a class="rk-logo" href="index.html">RK</a>
+      </div>
+
+      <nav class="rk-nav d-none d-lg-flex">
+        <a class="rk-nav-link nav-home" href="index.html">HOME</a>
+        <a class="rk-nav-link nav-exhibitions" href="exhibitions.html">EXHIBITIONS</a>
+        <a class="rk-nav-link nav-artists" href="artists.html">ARTISTS</a>
+        <a class="rk-nav-link nav-artfairs" href="artfairs.html">ART FAIRS</a>
+        <a class="rk-nav-link nav-about" href="about.html">ABOUT</a>
+      </nav>
+
+      <div class="rk-right d-none d-lg-flex">
+       <a class="rk-small-link rk-search-toggle" href="javascript:void(0)">Search</a>
+
+<div class="rk-search-dropdown">
+  <input
+    type="text"
+    class="rk-search-input"
+    placeholder="Search exhibitions, artists, artworks..."
+  >
+</div>
+
+        <a class="rk-small-link" href="contact.html">Contact</a>
+      </div>
+
+    </div>
+    <div class="rk-top-line"></div>
+  </div>
+</header>
+
+<!-- Offcanvas Menu (small popup inside page, not full huge panel) -->
+  <div class="offcanvas offcanvas-start rk-offcanvas" tabindex="-1" id="rkMenu" aria-labelledby="rkMenuLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="rkMenuLabel">Menu</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body rk-offcanvas-body">
+      <a class="rk-off-link" href="login.html">LOG IN</a>
+      <a class="rk-off-link" href="share.html">SHARE</a>
+      <a class="rk-off-link" href="language.html">LANGUAGE</a>
+      <a class="rk-off-link" href="settings.html">SETTING</a>
+
+      <hr class="my-2">
+
+      <!-- Click Search -> open a small search bar -->
+      <button class="btn rk-mini-btn" type="button" id="rkOpenSearch">
+        Search
+      </button>
+
+      <!-- small search box (hidden by default) -->
+      <div id="rkSearchWrap" class="rk-search-wrap">
+        <form class="d-flex gap-2" onsubmit="return false;">
+          <input class="form-control rk-search-input" type="search" placeholder="Type keywords…" aria-label="Search">
+          <button class="btn rk-mini-btn" type="button">Go</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+<!-- =========================
+     MAIN (EMPTY FOR NOW)
+     ========================= -->
+<main class="rk-page" style="padding-top: 0 !important;">
+
+  <section class="rk-about-hero d-flex align-items-center">
+    <div class="container-xxl rk-container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h1 class="rk-h rk-h-hero mb-3">ARTISTS</h1>
+          <p class="rk-p rk-hero-text">
+            Meet the artists represented by RKFA. Discover their biographies, artworks, and exhibitions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container-xxl rk-container">
+
+    <div class="rk-filter-row justify-content-center py-5">
+      <button class="rk-pill is-on">All</button>
+      <button class="rk-pill">Location</button>
+      <button class="rk-pill">Category</button>
+      <button class="rk-pill">A - Z</button>
+      
+      <div class="ms-3 position-relative d-inline-block">
+        <button class="rk-pill px-3" style="min-width: auto;">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="rk-artist-list">
+<div class="rk-artist-row-card">
+        <div class="row g-0 align-items-center h-100">
+          <div class="col-md-8 p-4 p-lg-5">
+            <h3 class="rk-h rk-h-mid mb-3">YEOH CHOO KUAN</h3>
+            <p class="rk-p rk-artist-bio">
+              Yeoh Choo Kuan (b. 1988, Malaysia) is known for his self-invented technique of "fleshing" — slicing paint to mimic the texture of flesh. His abstract expressionist works explore themes of violence, domesticity, and the human condition through rigorous mark-making.
+            </p>
+            <a href="viewdetail.html" class="rk-ex-btn mt-4">
+              LEARN MORE <span aria-hidden="true" class="ms-1">→</span>
+            </a>
+          </div>
+          <div class="col-md-4 d-flex align-items-center p-4">
+            <a href="viewdetail.html" class="d-block w-100">
+              <img src="images/30774010cce7466390f460a804f29d82.jpg" alt="Yeoh Choo Kuan" class="rk-artist-row-img">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rk-artist-row-card">
+        <div class="row g-0 align-items-center h-100">
+          <div class="col-md-8 p-4 p-lg-5">
+            <h3 class="rk-h rk-h-mid mb-3">NATEE UTARIT</h3>
+            <p class="rk-p rk-artist-bio">
+              Natee Utarit (b. 1970, Thailand) is one of the most significant figures in Southeast Asian contemporary painting. His work engages with the history of Western painting, using classical techniques to comment on the socio-political landscape of Thailand and the role of faith.
+            </p>
+            <a href="viewdetail.html" class="rk-ex-btn mt-4">
+              LEARN MORE <span aria-hidden="true" class="ms-1">→</span>
+            </a>
+          </div>
+          <div class="col-md-4 d-flex align-items-center p-4">
+            <a href="viewdetail.html" class="d-block w-100">
+              <img src="images/11_Natee-Utarit.-Photo-courtesy-of-the-artist-scaled.jpg"  alt="Natee Utarit" class="rk-artist-row-img">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rk-artist-row-card">
+        <div class="row g-0 align-items-center h-100">
+          <div class="col-md-8 p-4 p-lg-5">
+            <h3 class="rk-h rk-h-mid mb-3">HAFFENDI ANUAR</h3>
+            <p class="rk-p rk-artist-bio">
+              Haffendi Anuar (b. 1985, Malaysia) creates sculptures and installations that examine the urban fabric of Kuala Lumpur. His "pillbox" sculptures and fabric works reference local architecture, exploring the intersection of modernization and traditional cultural identity.
+            </p>
+            <a href="viewdetail.html" class="rk-ex-btn mt-4">
+              LEARN MORE <span aria-hidden="true" class="ms-1">→</span>
+            </a>
+          </div>
+          <div class="col-md-4 d-flex align-items-center p-4">
+            <a href="viewdetail.html" class="d-block w-100">
+              <img src="images/1a_Haffendi-Anuar-2019_photo-courtesy-of-Richard-Koh-Fine-Art-1-740x493.jpg" alt="Haffendi Anuar" class="rk-artist-row-img">
+            </a>
+          </div>
+        </div>
+      </div>
+     
+<div class="rk-artist-row-card">
+        <div class="row g-0 align-items-center h-100">
+          <div class="col-md-8 p-4 p-lg-5">
+            <h3 class="rk-h rk-h-mid mb-3">JUSTIN LIM</h3>
+            <p class="rk-p rk-artist-bio">
+              Justin Lim (b. 1983, Malaysia) works primarily in painting and installation. His surreal, narrative-driven works often depict isolated figures or objects in stage-like settings, reflecting on contemporary existence, alienation, and the psychology of space.
+            </p>
+            <a href="viewdetail.html" class="rk-ex-btn mt-4">
+              LEARN MORE <span aria-hidden="true" class="ms-1">→</span>
+            </a>
+          </div>
+          <div class="col-md-4 d-flex align-items-center p-4">
+            <a href="viewdetail.html" class="d-block w-100">
+              <img src="images/2169827.jpg" alt="Justin Lim" class="rk-artist-row-img">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rk-pagination py-5">
+      <nav aria-label="Page navigation">
+        <ul class="pagination justify-content-center gap-2">
+          <li class="page-item disabled">
+            <a class="page-link rk-page-link" href="#" tabindex="-1">Prev</a>
+          </li>
+          <li class="page-item"><a class="page-link rk-page-link active" href="#">1</a></li>
+          <li class="page-item"><a class="page-link rk-page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link rk-page-link" href="#">3</a></li>
+          <li class="page-item">
+            <a class="page-link rk-page-link" href="#">Next</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  </div>
+</main>
+
+<!-- =========================
+     FOOTER
+     ========================= -->
+<footer class="rk-footer">
+  <div class="container-xxl rk-container">
+    <div class="row">
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">SINGAPORE</h5>
+        <p>47 Jalan Pemimpin #03-05<br>Singapore 577200</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">BANGKOK</h5>
+        <p>Narathiwas Road, Bangkok</p>
+        <p>Tue–Sat, 11am–6pm</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">CONTACT</h5>
+        <p>+60 65 XXXX XXXX</p>
+        <p>info@rkfineart.com</p>
+      </div>
+
+      <div class="col-md-3">
+        <h5 class="rk-footer-title">FOLLOW US</h5>
+        <ul>
+          <li><i class="bi bi-facebook"></i> Facebook</li>
+          <li><i class="bi bi-youtube"></i> YouTube</li>
+          <li><i class="bi bi-instagram"></i> Instagram</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="rk-footer-copy">
+      © 2025 Richard Koh Fine Art. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

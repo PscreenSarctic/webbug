@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RKFA · Exhibitions</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-about">
+
+<!-- =========================
+     HEADER
+     ========================= -->
+<header class="rk-top">
+  <div class="container-xxl rk-container">
+    <div class="rk-top-inner">
+
+      <div class="d-flex align-items-center gap-3">
+        <button class="rk-burger" type="button"
+                data-bs-toggle="offcanvas" data-bs-target="#rkMenu">
+          &#9776;
+        </button>
+        <a class="rk-logo" href="index.html">RK</a>
+      </div>
+
+      <nav class="rk-nav d-none d-lg-flex">
+        <a class="rk-nav-link nav-home" href="index.html">HOME</a>
+        <a class="rk-nav-link nav-exhibitions" href="exhibitions.html">EXHIBITIONS</a>
+        <a class="rk-nav-link nav-artists" href="artists.html">ARTISTS</a>
+        <a class="rk-nav-link nav-artfairs" href="artfairs.html">ART FAIRS</a>
+        <a class="rk-nav-link nav-about" href="about.html">ABOUT</a>
+      </nav>
+
+      <div class="rk-right d-none d-lg-flex">
+       <a class="rk-small-link rk-search-toggle" href="javascript:void(0)">Search</a>
+
+<div class="rk-search-dropdown">
+  <input
+    type="text"
+    class="rk-search-input"
+    placeholder="Search exhibitions, artists, artworks..."
+  >
+</div>
+
+        <a class="rk-small-link" href="contact.html">Contact</a>
+      </div>
+
+    </div>
+    <div class="rk-top-line"></div>
+  </div>
+</header>
+
+<!-- Offcanvas Menu (small popup inside page, not full huge panel) -->
+  <div class="offcanvas offcanvas-start rk-offcanvas" tabindex="-1" id="rkMenu" aria-labelledby="rkMenuLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="rkMenuLabel">Menu</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body rk-offcanvas-body">
+      <a class="rk-off-link" href="login.html">LOG IN</a>
+      <a class="rk-off-link" href="share.html">SHARE</a>
+      <a class="rk-off-link" href="language.html">LANGUAGE</a>
+      <a class="rk-off-link" href="settings.html">SETTING</a>
+
+      <hr class="my-2">
+
+      <!-- Click Search -> open a small search bar -->
+      <button class="btn rk-mini-btn" type="button" id="rkOpenSearch">
+        Search
+      </button>
+
+      <!-- small search box (hidden by default) -->
+      <div id="rkSearchWrap" class="rk-search-wrap">
+        <form class="d-flex gap-2" onsubmit="return false;">
+          <input class="form-control rk-search-input" type="search" placeholder="Type keywords…" aria-label="Search">
+          <button class="btn rk-mini-btn" type="button">Go</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+
+
+    <!-- =========================
+         ABOUT HERO (with heavy/dark top block)
+         ========================= -->
+    <section class="rk-about-hero">
+      <div class="rk-hero-dark"></div>
+
+      <div class="container-xxl rk-container">
+        <div class="rk-about-hero-card">
+          <div class="row g-4 align-items-center">
+
+            <div class="col-lg-5">
+              <h1 class="rk-h rk-h-hero">ABOUT THE<br>GALLERY</h1>
+              <p class="rk-sub">
+                A contemporary art platform rooted in Southeast Asia.
+              </p>
+            </div>
+
+<div class="col-lg-7" style="padding-top: 50px;">
+  <img class="rk-img rk-img-hero"
+       src="images/RKFA-SG-Installation-view_2020_Natee-Utarit_7.jpg"
+       alt="Gallery interior">
+</div>
+
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  <!-- =========================
+     INSIDE THE GALLERY
+     ========================= -->
+<section class="rk-section">
+  <div class="container-xxl rk-container">
+
+    <div class="row gx-5 gy-4 align-items-start">
+
+      <!-- LEFT: image grid -->
+      <div class="col-lg-7">
+        <div class="row g-3">
+          <div class="col-6">
+            <img class="rk-img rk-img-tile"
+                 src="images/Lucas-Tan-The-Day-He-Came-Over-2024-Oil-on-canvas-60-x-70-cm.jpg"
+                 
+                alt="">
+          </div>
+          <div class="col-6">
+            <img class="rk-img rk-img-tile"
+                 src="images/Samuel-Xun-The-Hidden-Agendas-2025-Textile-assemblage-and-gilding-on-canvas-40-x-60-cm.jpg"
+                 alt="">
+          </div>
+          <div class="col-6">
+            <img class="rk-img rk-img-tile"
+                 src="images/RKFA-SG-Installation-view_2020_Natee-Utarit_7.jpg"
+                 alt="">
+          </div>
+          <div class="col-6">
+            <img class="rk-img rk-img-tile"
+                 src="images/RKFA-SG-E-invite-general_2020-scaled.jpg"
+                 alt="">
+          </div>
+        </div>
+      </div>
+
+<!-- RIGHT: title + text + expandable intro -->
+<div class="col-lg-5">
+
+  <!-- I place the section title on the right to balance the image grid -->
+  <h2 class="rk-h rk-h-sec text-end me-4">
+  INSIDE THE<br>GALLERY
+</h2>
+
+
+  <p class="rk-p mt-3">
+    Richard Koh Fine Art is dedicated to advancing Southeast Asian contemporary art
+    through exhibitions, artist development, and cross-cultural dialogue.
+  </p>
+
+  <!-- Toggle button -->
+  <div class="d-flex justify-content-end mt-3">
+    <button class="rk-ex-btn rk-ex-btn-solid"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#rkInsideMore"
+            aria-expanded="false"
+            aria-controls="rkInsideMore">
+      READ MORE
+    </button>
+  </div>
+
+  <!-- Expanded content (same width as text column) -->
+  <div class="collapse mt-3" id="rkInsideMore">
+    <div class="rk-expand-card">
+
+      <p class="rk-p rk-p-small">
+        Founded in 2005, with spaces in Singapore and Bangkok, Richard Koh Fine Art
+        is committed to the promotion of Southeast Asian contemporary art on regional
+        and international platforms.
+      </p>
+
+      <p class="rk-p rk-p-small">
+        Centered around a core belief in developing an artist’s career, the gallery
+        identifies understated yet promising practices and provides opportunities
+        for them to flourish through exhibitions, publications, and cross-border
+        collaborations.
+      </p>
+
+      <p class="rk-p rk-p-small mb-0">
+        In addition to its physical galleries, the gallery maintains an active online
+        presence through Artsy and Artling, supporting regional and intercultural dialogue.
+      </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="rk-divider"></div>
+ 
+</section>
+
+    <!-- =========================
+         OUR MISSION (two cards row)
+         ========================= -->
+    <section class="rk-section">
+      <div class="container-xxl rk-container">
+
+        <div class="row g-0 rk-mission">
+
+          <div class="col-lg-5 rk-mission-left">
+            <img class="rk-img rk-img-mission" src="images/屏幕截图 2025-12-30 202550.png" alt="RKFA mark">
+	      </div>
+
+       <div class="col-lg-7 rk-mission-right">
+  <div class="rk-mission-kicker">ABOUT US</div>
+
+  <h3 class="rk-h rk-h-mid">OUR MISSION</h3>
+
+  <p class="rk-p rk-p-mid">
+    To support long-term artist development, foster Southeast Asian contemporary art discourse,
+    and create platforms where emerging and established voices can be seen, heard, and understood.
+  </p>
+
+  <!-- I separate the button from the text to create clear visual breathing space -->
+  <div class="rk-btnrow rk-btnrow-mission">
+    <a class="rk-ex-btn rk-ex-btn-solid" href="#">
+      READ MORE <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</div>
+
+        </div>
+
+        <div class="rk-divider"></div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         GALLERY HISTORY (4 equal cards)
+         ========================= -->
+    <section class="rk-section">
+      <div class="container-xxl rk-container">
+
+       <h2 class="rk-h rk-h-xl rk-history-title">GALLERY HISTORY</h2>
+
+        <div class="rk-gap-md"></div>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="rk-history-card">
+              <div class="rk-year">2005</div>
+              <div class="rk-event">Founding of Richard Koh Fine Art</div>
+              <p class="rk-p rk-p-small">
+                RKFA was established in Singapore with a vision to introduce emerging Southeast Asian voices to a broader
+                audience, supporting underrepresented artists and experimental contemporary practices.
+              </p>
+              <img class="rk-img rk-img-history" src="images/Installation-shot-4.jpg" alt="">
+				
+            </article>
+          </div>
+       
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="rk-history-card">
+              <div class="rk-year">2010</div>
+              <div class="rk-event">Expansion of Regional Collaboration</div>
+              <p class="rk-p rk-p-small">
+                The gallery strengthened its network through partnerships with independent spaces, curators, and artist-led
+                initiatives—marking a growing commitment to regional dialogue and cross-border exchange.
+              </p>
+              <img class="rk-img rk-img-history" src="images/Installation-view-3_Yeoh-Choo-Kuan_Once-Broken_considered-Soul_.jpg" alt="">
+            </article>
+          </div>
+          
+	<div class="col-12 col-md-6 col-lg-3">
+        <article class="rk-history-card">
+              <div class="rk-year">2017</div>
+              <div class="rk-event">Opening of Bangkok Space</div>
+              <p class="rk-p rk-p-small">
+                A second permanent space was launched in Bangkok, expanding RKFA’s presence and enabling deeper engagement
+                with Thailand’s contemporary art community and new international audiences.
+              </p>
+              <img class="rk-img rk-img-history" src="images/Installation-view-1_Yeoh-Choo-Kuan_Once-Broken_considered-Soul_.jpg" alt="">
+            </article>
+          </div>
+  
+<div class="col-12 col-md-6 col-lg-3">
+        <article class="rk-history-card">
+              <div class="rk-year">2020</div>
+              <div class="rk-event">Digital Growth &amp; Global Reach</div>
+              <p class="rk-p rk-p-small">
+                RKFA expanded its digital footprint through online exhibitions and publications, increasing visibility despite
+                global shifts and reaching new international collectors and readers.
+              </p>
+              <img class="rk-img rk-img-history" src="images/Tosachat-Eclectic_RKFA-BKK_Natee-Utarit_install-shots-02-03_05.jpg" alt="">
+            </article>
+          </div>
+       </div>
+
+        <div class="rk-divider"></div>
+      </div>
+    </section>
+
+
+    <!-- =========================
+         TEAM (E8E4DF card, details left, title right, full width image)
+         ========================= -->
+    <section class="rk-section rk-section-last">
+      <div class="container-xxl rk-container">
+
+        <div class="rk-team-card">
+
+          <div class="row align-items-start g-4 rk-team-top">
+            <div class="col-lg-7">
+              <div class="rk-kicker">WHO WE ARE</div>
+              <div class="rk-quote">
+                A dedicated team of curators, researchers, and coordinators supporting artists and programming across
+                Singapore and Bangkok.
+              </div>
+            </div>
+            <div class="col-lg-5 text-lg-end">
+              <div class="rk-team-title">TEAM</div>
+            </div>
+          </div>
+
+          <img class="rk-img rk-img-team" src="images/teamwork-e1469424129768.jpg" alt="Team photo">
+        </div>
+
+      </div>
+    </section>
+
+ 
+
+
+ <!-- FOOTER (same) -->
+  <footer class="rk-footer">
+    <div class="container-xxl rk-container">
+      <div class="row">
+        <div class="col-md-3">
+          <h5 class="rk-footer-title">SINGAPORE</h5>
+          <p>47 Jalan Pemimpin #03-05<br>Singapore 577200</p>
+          <p>Tue–Sat, 11am–6pm</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="rk-footer-title">BANGKOK</h5>
+          <p>Narathiwas Road, Bangkok</p>
+          <p>Tue–Sat, 11am–6pm</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="rk-footer-title">CONTACT</h5>
+          <p>+60 65 XXXX XXXX</p>
+          <p>info@rkfineart.com</p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="rk-footer-title">FOLLOW US</h5>
+          <ul>
+            <li><i class="bi bi-facebook"></i> Facebook</li>
+            <li><i class="bi bi-youtube"></i> YouTube</li>
+            <li><i class="bi bi-instagram"></i> Instagram</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rk-footer-copy">
+        © 2025 Richard Koh Fine Art. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
